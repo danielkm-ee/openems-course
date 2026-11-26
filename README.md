@@ -9,6 +9,7 @@ The above text is written by a Human :)
 As-is the install guide. I will do my best to keep authorship clear.
 
 # Repository Layout
+```
 openems-course/
 ├── README.md            # index of projects, one key plot each
 ├── INSTALL.md           # openEMS commit + version you built (1.1)
@@ -33,3 +34,4 @@ openems-course/
 │       └── runs/        # IGNORED: raw solver output (MB to GB)
 ├── hardware/            # KiCad projects for test boards (4.2)
 └── measurements/        # raw VNA files, cal notes, photos (4.1)
+```
