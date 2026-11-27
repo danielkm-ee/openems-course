@@ -7,7 +7,7 @@
     "f_loss": 2450000000.0,
     "sub_h": 1.524,
     "sub_size": 60.0,
-    "sub_cells": 4,
+    "sub_cells": 8,
     "feed_x": -6.0,
     "feed_R": 50.0,
     "f0": 2000000000.0,
@@ -18,12 +18,12 @@
       150.0
     ]
   },
-  "git_commit": null,
-  "cells": 103635,
-  "runtime_s": null,
-  "f_res_GHz": 2.4325,
-  "s11_min_dB": -27.904504499814507,
+  "git_commit": "f0eecb7",
+  "cells": 618728,
+  "runtime_s": 37.15862059593201,
+  "f_res_GHz": 2.455,
+  "s11_min_dB": -31.83800244545553,
   "f_tl_model_GHz": 2.513372451641642,
-  "directivity_dBi": 6.805051689718428,
-  "efficiency": 0.9014780372204841
+  "directivity_dBi": 6.7811035826690444,
+  "efficiency": 0.9161586501514473
 }
